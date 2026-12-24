@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=230&section=header&text=Mahmoud%20Badry&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20Student%20%7C%20Builder%20%7C%20Assiut%2C%20Egypt&descAlignY=58&descSize=20" width="100%" alt="Mahmoud Badry — بانر الملف الشخصي" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=230&section=header&text=Mahmoud%20Badry&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=AI%20Student%20%7C%20Builder%20%7C%20Assiut%2C%20Egypt&descAlignY=58&descSize=20" width="100%" alt="Mahmoud Badry — بانر الملف الشخصي" />
 
 <a href="https://github.com/ma7mo7ud54-afk">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=900&lines=AI+Student+from+Assiut%2C+Egypt+%F0%9F%87%AA%F0%9F%87%AC;Building+STOREXIA+%F0%9F%9B%8D%EF%B8%8F;Creator+of+Souqna-EGY;Exploring+misr.ai+%F0%9F%A4%96;AI+%C3%97+E-commerce+%C3%97+Web" alt="نص متحرك تعريفي بـ Mahmoud Badry" />
