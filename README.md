@@ -149,7 +149,7 @@ I'm **Mahmoud Badry**, an **Artificial Intelligence student** from **Assiut, Egy
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ma7mo7ud54-afk&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="رسم نشاط المساهمات · Contribution activity graph" />
+
 
 </div>
 
