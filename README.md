@@ -183,3 +183,6 @@ I'm **Mahmoud Badry**, an **Artificial Intelligence student** from **Assiut, Egy
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" alt="تذييل الملف الشخصي" />
 
 </div>
+
+🌐 [Portfolio](https://portfolio.storexia.site) · [Souqna-EGY](https://souqna-egy.storexia.site) · [STOREXIA](https://storexia.site)
+
